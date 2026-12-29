@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Fallup",
+    "slug": "fallup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B1426"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.fallup"
+    },
+    "android": {
+      "package": "com.yourcompany.fallup"
+    },
+    "plugins": [],
+    "web": {
+      "output": "static"
+    },
+    "experiments": {
+      "baseUrl": "/FallUp"
+    }
+  }
+}
